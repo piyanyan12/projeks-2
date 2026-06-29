@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Quiz Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Halaman Awal -->
+      <div id="start-screen" class="screen active">
+        <h1>Trivia Master</h1>
+        <p>Pilih kategori dan uji pengetahuanmu!</p>
+
+        <!-- Tambahan Dropdown Kategori -->
+        <select id="category-select" class="dropdown">
+          <option value="any">Semua Kategori (Acak)</option>
+          <option value="17">Sains & Alam</option>
+          <option value="15">Video Game</option>
+          <option value="18">Ilmu Komputer</option>
+          <option value="21">Olahraga</option>
+          <option value="11">Film & Bioskop</option>
+        </select>
+
+        <button id="start-btn" class="btn primary-btn">Mulai Kuis</button>
+      </div>
+      <!-- Halaman Loading -->
+      <div id="loader" class="screen">
+        <div class="spinner"></div>
+        <p>Mengambil pertanyaan dari server...</p>
+      </div>
+
+      <!-- Halaman Kuis -->
+      <div id="quiz-screen" class="screen">
+        <div class="header">
+          <div class="hud-item">
+            <p class="hud-prefix">Soal</p>
+            <h2 class="hud-main-text" id="question-counter">1/10</h2>
+          </div>
+          <div class="hud-item">
+            <p class="hud-prefix">Skor</p>
+            <h2 class="hud-main-text" id="score">0</h2>
+          </div>
+        </div>
+
+        <div class="timer-bar-container">
+          <div id="timer-bar"></div>
+        </div>
+
+        <h2 id="question">Pertanyaan akan muncul di sini</h2>
+        <div id="choices-container" class="choices-grid">
+          <!-- Pilihan Ganda -->
+        </div>
+      </div>
+
+      <!-- Halaman Hasil -->
+      <div id="result-screen" class="screen">
+        <h1>Kuis Selesai!</h1>
+        <p class="final-score-text">Skor Akhir Kamu:</p>
+        <h2 id="final-score">0</h2>
+        <button id="restart-btn" class="btn primary-btn">Main Lagi</button>
+      </div>
+    </div>
+
+    <script src="script-quis.js"></script>
+  </body>
+</html>
